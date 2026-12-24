@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+data/*
+!data/downloads/
+data/downloads/*
+*.zip
+!data/downloads/*.zip
+food_dm_ml2_work/
