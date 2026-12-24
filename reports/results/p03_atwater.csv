@@ -1,0 +1,3 @@
+model,fat,carb,protein,intercept,r2,median_abs_error_kcal
+Atwater 9-4-4,9.000,4.000,4.000,0.000,0.992,8.600
+least squares,8.738,3.890,4.380,11.078,0.993,6.099
