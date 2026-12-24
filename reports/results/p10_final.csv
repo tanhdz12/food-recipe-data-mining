@@ -1,0 +1,31 @@
+task,data,model,n,macro_f1,ci_low,ci_high,accuracy,auc
+calorie,Food.com test,Experiment A ceiling,46066,0.9642,0.9625,0.9658,0.9642,
+calorie,Food.com test,Logistic Regression,46066,0.5585,0.5539,0.5632,0.5625,
+calorie,Food.com test,Random Forest,46066,0.5516,0.5471,0.5562,0.5577,
+calorie,Food.com test,Linear SVM,46066,0.5514,0.5467,0.5560,0.5598,
+calorie,Food.com test,Naive Bayes,46066,0.4883,0.4837,0.4931,0.4939,
+calorie,Food.com test,Stratified random,46066,0.3352,0.3310,0.3395,0.3353,
+diet,Food.com test,Hybrid (rule + Random Forest),21130,0.8563,0.8498,0.8629,0.9273,
+diet,Food.com test,Random Forest,21130,0.8563,0.8498,0.8629,0.9272,
+diet,Food.com test,Linear SVM,21130,0.8551,0.8485,0.8616,0.9286,
+diet,Food.com test,Logistic Regression,21130,0.8513,0.8445,0.8579,0.9260,
+diet,Food.com test,Ingredient rule,21130,0.8498,0.8433,0.8563,0.9224,
+diet,Food.com test,Naive Bayes,21130,0.7778,0.7702,0.7852,0.8721,
+diet,Food.com test,Stratified random,21130,0.3380,0.3315,0.3446,0.5112,
+diet,Epicurious,Ingredient rule,12849,0.9262,0.9206,0.9319,0.9512,
+diet,Epicurious,Hybrid (rule + Random Forest),12849,0.9251,0.9195,0.9311,0.9501,
+diet,Epicurious,Random Forest,12849,0.9248,0.9193,0.9308,0.9498,
+diet,Epicurious,Linear SVM,12849,0.9054,0.8991,0.9120,0.9417,
+diet,Epicurious,Logistic Regression,12849,0.8988,0.8926,0.9054,0.9339,
+diet,Epicurious,Naive Bayes,12849,0.8242,0.8165,0.8322,0.8731,
+diet,Epicurious,Stratified random,12849,0.3246,0.3163,0.3326,0.4405,
+vegan,Food.com test,Random Forest,21130,0.8475,0.8399,0.8551,0.9363,0.9686
+vegan,Food.com test,Ingredient rule,21130,0.8435,0.8359,0.8513,0.9325,0.9305
+vegan,Food.com test,Logistic Regression,21130,0.8290,0.8216,0.8368,0.9233,0.9691
+vegan,Food.com test,Naive Bayes,21130,0.7984,0.7892,0.8069,0.9150,0.9531
+vegan,Food.com test,Stratified random,21130,0.5035,0.4968,0.5106,0.8287,0.5035
+vegan,Epicurious,Random Forest,12849,0.9184,0.9113,0.9254,0.9628,0.9797
+vegan,Epicurious,Ingredient rule,12849,0.9167,0.9095,0.9234,0.9612,0.9517
+vegan,Epicurious,Logistic Regression,12849,0.8854,0.8777,0.8930,0.9433,0.9768
+vegan,Epicurious,Naive Bayes,12849,0.8345,0.8250,0.8442,0.9203,0.9572
+vegan,Epicurious,Stratified random,12849,0.4997,0.4913,0.5085,0.8078,0.5008

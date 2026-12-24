@@ -1,0 +1,9 @@
+hypothesis,task,data,model_a,model_b,f1_difference,ci_low,ci_high,p_bootstrap,only_a_right,only_b_right,p_mcnemar,p_bootstrap_holm,p_mcnemar_holm
+H1,calorie,Food.com test,Logistic Regression,Stratified random,0.2233,0.2169,0.2297,0.0010,17222,6752,0.0000,0.0080,0.0000
+H1,calorie,Food.com test,Experiment A ceiling,Logistic Regression,0.4056,0.4008,0.4104,0.0010,19182,678,0.0000,0.0080,0.0000
+H2,diet,Food.com test,Hybrid (rule + Random Forest),Random Forest,0.0000,-0.0002,0.0002,0.8136,3,2,1.0000,0.9085,1.0000
+H2,diet,Food.com test,Hybrid (rule + Random Forest),Ingredient rule,0.0065,0.0039,0.0091,0.0010,169,66,0.0000,0.0080,0.0000
+H2,diet,Food.com test,Random Forest,Ingredient rule,0.0065,0.0039,0.0092,0.0010,171,69,0.0000,0.0080,0.0000
+H2,vegan,Food.com test,Random Forest,Ingredient rule,0.0040,0.0011,0.0070,0.0120,143,64,0.0000,0.0480,0.0000
+H6,diet,Epicurious,Hybrid (rule + Random Forest),Ingredient rule,-0.0011,-0.0038,0.0015,0.4148,56,70,0.2467,0.9085,0.4934
+H6,diet,Epicurious,Random Forest,Ingredient rule,-0.0014,-0.0041,0.0012,0.3028,57,75,0.1387,0.9085,0.4160

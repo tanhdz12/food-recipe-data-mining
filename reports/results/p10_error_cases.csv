@@ -1,0 +1,5 @@
+rule_sees,recipes,errors,error_rate,vegan_vegetarian_swaps,share_of_errors
+animal,4127,233,0.0565,137,0.1516
+meat,13839,112,0.0081,0,0.0729
+plant,2701,1005,0.3721,932,0.6539
+"plant, unsure items",463,187,0.4039,174,0.1217

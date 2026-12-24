@@ -1,0 +1,7 @@
+data,class,precision,recall,f1,support
+Food.com test,vegan,0.6179,0.9010,0.7331,2030
+Food.com test,vegetarian,0.9338,0.7740,0.8464,5154
+Food.com test,meat,0.9911,0.9877,0.9894,13946
+Epicurious,vegan,0.8070,0.9124,0.8565,1576
+Epicurious,vegetarian,0.9624,0.9075,0.9341,4657
+Epicurious,meat,0.9802,0.9891,0.9847,6616
