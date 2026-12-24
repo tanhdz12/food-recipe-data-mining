@@ -1,0 +1,19 @@
+attribute,type,missing,distinct,min,max
+name,document (text),1,230185,,
+id,categorical (identifier),0,231637,,
+minutes,"numerical, discrete",0,888,0.0000,2147483647.0000
+contributor_id,categorical (identifier),0,27926,,
+submitted,date,0,5090,,
+tags,set of categorical values,0,209115,,
+n_steps,"numerical, discrete",0,94,0.0000,145.0000
+steps,document (text),0,231074,,
+description,document (text),4979,222668,,
+ingredients,set of categorical values,0,230475,,
+n_ingredients,"numerical, discrete",0,41,1.0000,43.0000
+calories,"numerical, continuous",0,21479,0.0000,434360.2000
+fat_pdv,"numerical, continuous",0,920,0.0000,17183.0000
+sugar_pdv,"numerical, continuous",0,2449,0.0000,362729.0000
+sodium_pdv,"numerical, continuous",0,890,0.0000,29338.0000
+protein_pdv,"numerical, continuous",0,632,0.0000,6552.0000
+satfat_pdv,"numerical, continuous",0,1197,0.0000,10395.0000
+carbs_pdv,"numerical, continuous",0,513,0.0000,36098.0000
