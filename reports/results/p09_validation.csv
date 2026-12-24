@@ -1,0 +1,9 @@
+method,hr10,ndcg10
+"User clusters, k=10",0.0210,0.0100
+"Content + popularity, w=0.1",0.0190,0.0099
+"Item CF + content, w=0.1",0.0037,0.0018
+"Content + popularity, w=0.3",0.0143,0.0078
+"Item CF + content, w=0.3",0.0040,0.0021
+"Content + popularity, w=0.5",0.0130,0.0064
+"Item CF + content, w=0.5",0.0030,0.0016
+"User clusters, k=30",0.0160,0.0084
