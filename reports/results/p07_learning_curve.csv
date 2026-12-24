@@ -1,0 +1,25 @@
+task,model,train_rows,macro_f1
+diet,Naive Bayes,2000,0.6951
+diet,Logistic Regression,2000,0.8137
+diet,Linear SVM,2000,0.8104
+diet,Naive Bayes,8000,0.7565
+diet,Logistic Regression,8000,0.8406
+diet,Linear SVM,8000,0.8467
+diet,Naive Bayes,32000,0.7743
+diet,Logistic Regression,32000,0.8518
+diet,Linear SVM,32000,0.8609
+diet,Naive Bayes,67485,0.7790
+diet,Logistic Regression,67485,0.8608
+diet,Linear SVM,67485,0.8634
+calorie,Naive Bayes,2000,0.4330
+calorie,Logistic Regression,2000,0.4671
+calorie,Linear SVM,2000,0.4667
+calorie,Naive Bayes,8000,0.4630
+calorie,Logistic Regression,8000,0.5024
+calorie,Linear SVM,8000,0.5052
+calorie,Naive Bayes,32000,0.4817
+calorie,Logistic Regression,32000,0.5350
+calorie,Linear SVM,32000,0.5325
+calorie,Naive Bayes,147333,0.4916
+calorie,Logistic Regression,147333,0.5596
+calorie,Linear SVM,147333,0.5516

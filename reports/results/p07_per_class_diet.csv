@@ -1,0 +1,4 @@
+class,precision,recall,f1,support
+vegan,0.6160,0.7655,0.6826,968
+vegetarian,0.8630,0.8056,0.8333,2361
+meat,0.9918,0.9802,0.9860,6671
