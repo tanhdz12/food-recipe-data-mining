@@ -1,0 +1,8 @@
+step,rows_left,removed
+raw,231637,0
+missing name,231636,1
+calories = 0,231583,53
+calories > 5000,230534,1049
+minutes > 1 week,230290,244
+no ingredients,230290,0
+duplicate name and ingredients,230233,57
