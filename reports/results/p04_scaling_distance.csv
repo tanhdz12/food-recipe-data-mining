@@ -1,0 +1,6 @@
+scaling,euclidean,manhattan,chebyshev,cosine
+none,0.5652,0.5869,0.5494,0.5875
+min-max,0.5667,0.5710,0.5422,0.5653
+z-score,0.5768,0.5912,0.5633,0.5686
+log + min-max,0.6047,0.6123,0.6120,0.6069
+log + z-score,0.6035,0.6043,0.5877,0.6006

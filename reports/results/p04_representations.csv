@@ -1,0 +1,13 @@
+task,blocks,features,macro_f1,std
+diet,bag,1572,0.7423,0.0040
+diet,tfidf,1009,0.8046,0.0094
+diet,bag + tfidf,2581,0.7962,0.0021
+diet,bag + tfidf + rule,2584,0.8386,0.0019
+diet,bag + tfidf + rule + usda,2591,0.8386,0.0031
+diet,bag + tfidf + rule + usda + size,2594,0.8379,0.0034
+calorie,bag,1544,0.4991,0.0045
+calorie,tfidf,1024,0.5042,0.0073
+calorie,bag + tfidf,2568,0.5071,0.0105
+calorie,bag + tfidf + rule,2571,0.5100,0.0082
+calorie,bag + tfidf + rule + usda,2578,0.5110,0.0090
+calorie,bag + tfidf + rule + usda + size,2581,0.5111,0.0091
