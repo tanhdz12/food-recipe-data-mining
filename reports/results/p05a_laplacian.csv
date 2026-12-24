@@ -1,0 +1,10 @@
+feature,laplacian_score,variance_log
+satfat_pdv,0.0683,2.0493
+fat_pdv,0.0683,1.6125
+protein_pdv,0.0760,1.5790
+carbs_pdv,0.0848,1.0553
+sugar_pdv,0.0864,2.1830
+sodium_pdv,0.0917,1.6743
+n_ingredients,0.1098,0.1466
+n_steps,0.1120,0.2890
+minutes,0.1342,1.1661

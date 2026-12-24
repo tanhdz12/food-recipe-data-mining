@@ -1,0 +1,21 @@
+feature,importance
+n_meat,0.5620
+n_animal,0.0481
+bag:chicken breast,0.0178
+bag:ground beef,0.0125
+bag:sugar,0.0106
+bag:onion,0.0086
+bag:worcestershire sauce,0.0084
+bag:baking powder,0.0076
+bag:banana,0.0066
+bag:shrimp,0.0066
+bag:egg,0.0065
+bag:chicken broth,0.0063
+bag:pepper,0.0061
+bag:vanilla,0.0059
+n_unsure,0.0058
+bag:chicken,0.0055
+bag:bacon,0.0047
+bag:chicken breast half,0.0047
+bag:baking soda,0.0046
+bag:butter,0.0045

@@ -1,0 +1,19 @@
+search,n_columns,macro_f1,columns
+forward,1,0.7031,fat_pdv
+forward,2,0.7753,"fat_pdv, carbs_pdv"
+forward,3,0.8550,"fat_pdv, carbs_pdv, protein_pdv"
+forward,4,0.8566,"fat_pdv, carbs_pdv, protein_pdv, n_steps"
+forward,5,0.8575,"fat_pdv, carbs_pdv, protein_pdv, n_steps, sodium_pdv"
+forward,6,0.8573,"fat_pdv, carbs_pdv, protein_pdv, n_steps, sodium_pdv, sugar_pdv"
+forward,7,0.8581,"fat_pdv, carbs_pdv, protein_pdv, n_steps, sodium_pdv, sugar_pdv, minutes"
+forward,8,0.8555,"fat_pdv, carbs_pdv, protein_pdv, n_steps, sodium_pdv, sugar_pdv, minutes, n_ingredients"
+forward,9,0.8571,"fat_pdv, carbs_pdv, protein_pdv, n_steps, sodium_pdv, sugar_pdv, minutes, n_ingredients, satfat_pdv"
+backward,9,0.8571,"fat_pdv, sugar_pdv, sodium_pdv, protein_pdv, satfat_pdv, carbs_pdv, minutes, n_steps, n_ingredients"
+backward,8,0.8560,"fat_pdv, sodium_pdv, protein_pdv, satfat_pdv, carbs_pdv, minutes, n_steps, n_ingredients"
+backward,7,0.8559,"fat_pdv, sodium_pdv, protein_pdv, carbs_pdv, minutes, n_steps, n_ingredients"
+backward,6,0.8560,"fat_pdv, sodium_pdv, protein_pdv, carbs_pdv, minutes, n_steps"
+backward,5,0.8575,"fat_pdv, sodium_pdv, protein_pdv, carbs_pdv, n_steps"
+backward,4,0.8566,"fat_pdv, protein_pdv, carbs_pdv, n_steps"
+backward,3,0.8550,"fat_pdv, protein_pdv, carbs_pdv"
+backward,2,0.7753,"fat_pdv, carbs_pdv"
+backward,1,0.7031,fat_pdv
