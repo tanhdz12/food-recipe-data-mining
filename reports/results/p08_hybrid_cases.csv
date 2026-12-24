@@ -1,0 +1,7 @@
+model,purity,rule_decides_for
+Random Forest,0.9000,"animal, meat"
+Random Forest,0.9500,meat
+Random Forest,0.9800,meat
+Linear SVM,0.9000,"animal, meat"
+Linear SVM,0.9500,meat
+Linear SVM,0.9800,meat

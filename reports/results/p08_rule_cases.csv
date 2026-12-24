@@ -1,0 +1,5 @@
+rule_sees,meat,vegan,vegetarian,recipes
+animal,0.0290,0.0305,0.9405,16597
+meat,0.9927,0.0014,0.0059,55550
+plant,0.0308,0.6275,0.3417,10460
+"plant, unsure items",0.0657,0.4543,0.4800,1750

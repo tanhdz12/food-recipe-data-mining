@@ -1,0 +1,4 @@
+task,best_member,best_member_f1,vote_f1,p_corrected_t,mean_member_error,best_member_error,formula_error_3_of_4,vote_error,mean_error_correlation
+calorie,Logistic Regression,0.5055,0.5057,0.9208,0.5237,0.4889,0.3489,0.4880,0.4213
+diet,Linear SVM,0.8416,0.8375,0.1523,0.1346,0.0763,0.0088,0.0796,0.4629
+vegan,Logistic Regression,0.8286,0.8299,0.0370,0.0863,0.0750,0.0024,0.0741,0.4677

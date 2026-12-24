@@ -1,0 +1,12 @@
+model,macro_f1,std,accuracy,p_vs_best_holm
+"Hybrid Random Forest, purity 0.98",0.8603,0.0049,0.9302,1.0000
+"Hybrid Random Forest, purity 0.95",0.8603,0.0049,0.9302,
+Random Forest,0.8601,0.0050,0.9301,1.0000
+"Hybrid Random Forest, purity 0.90",0.8597,0.0050,0.9296,1.0000
+Vote RF + LR + SVM,0.8591,0.0043,0.9313,1.0000
+Linear SVM,0.8579,0.0047,0.9312,1.0000
+"Hybrid Linear SVM, purity 0.90",0.8576,0.0054,0.9302,1.0000
+"Hybrid Linear SVM, purity 0.98",0.8573,0.0045,0.9307,1.0000
+"Hybrid Linear SVM, purity 0.95",0.8573,0.0045,0.9307,1.0000
+Logistic Regression,0.8552,0.0044,0.9289,0.2922
+Ingredient rule,0.8544,0.0044,0.9260,0.0131
